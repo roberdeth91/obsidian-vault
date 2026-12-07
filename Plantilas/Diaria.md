@@ -1,10 +1,11 @@
 ---
-fecha: {{date:YYYY-MM-DD}}
+fecha:
+  "{ date:YYYY-MM-DD }":
 gym: false
 estudio: false
 lectura: false
-sueno: 
-animo: 
+sueno:
+animo:
 ---
 
 # {{date:dddd D [de] MMMM}}
