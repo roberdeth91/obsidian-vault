@@ -1,11 +1,11 @@
 ---
-fecha:
-  "{ date:YYYY-MM-DD }":
+fecha: {{date:YYYY-MM-DD}}
 gym: false
 estudio: false
 lectura: false
-sueno:
-animo:
+meditacion: false
+sueno: 
+animo: 
 ---
 
 # {{date:dddd D [de] MMMM}}
@@ -19,6 +19,7 @@ animo:
 - [ ] Gym
 - [ ] Estudio (bloque de 45-60 min)
 - [ ] Lectura (mínimo 10 páginas)
+- [ ] Meditación (10 min)
 
 ## Bloques del día
 - Mañana: 
